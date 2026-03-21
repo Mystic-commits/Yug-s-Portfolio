@@ -85,7 +85,7 @@ export const config = {
             image: "/images/sentinel.png",
             description: "Privacy-first, local AI file organization platform that automates digital decluttering by intelligently scanning, categorizing, and sorting files directly on the user's device. Sensitive data never leaves the local environment. Features real-time task monitoring via WebSockets, context-aware file sorting using local LLMs, cross-platform native desktop deployment (macOS/Windows), and a high-performance glassmorphic UI with drag-and-drop interactions.",
             github: "https://github.com/Mystic-commits/Sentinel",
-            demo: "https://github.com/Mystic-commits/Sentinel"
+            demo: "https://sentinel-ten-black.vercel.app/"
         },
         {
             id: 2,
@@ -95,7 +95,7 @@ export const config = {
             image: "/images/udyam.png",
             description: "Civic-tech platform that helps MSMEs discover relevant government schemes and streamline documentation. Won 3rd Prize at IIT Roorkee (ProdG Hackathon). Features eligibility-based scheme filtering by location/sector, user profiles, document uploads, and application tracking.",
             github: "https://github.com/Mystic-commits/Udyam-Saathi",
-            demo: "https://github.com/Mystic-commits/Udyam-Saathi"
+            demo: "https://udyamsaathi.netlify.app/"
         },
         {
             id: 3,
@@ -114,7 +114,8 @@ export const config = {
             technologies: "TypeScript, React, Node.js, Prisma, PostgreSQL",
             image: "/images/quillora.png",
             description: "A modern writing and publishing platform inspired by Medium. Features a clean, distraction-free editor, user authentication, article publishing, and responsive layouts. Built with a robust TypeScript backend and Prisma ORM for reliable data management.",
-            github: "https://github.com/Mystic-commits/Quillora-Project"
+            github: "https://github.com/Mystic-commits/Quillora-Project",
+            demo: "https://quillora.netlify.app/"
         },
         {
             id: 5,
